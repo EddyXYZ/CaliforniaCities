@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body id="form-body">
+        <form>
+            <label class="form-label" for="first-name">First Name:</label>
+            <input type="text" id="first-name" name="first-name" />
+
+            <label class="form-label" for="last-name">Last Name:</label>
+            <input type="text" id="last-name" name="last-name" />
+
+            <label class="form-label" for="email">Email Address:</label>
+            <input type="email" id="email" name="email" />
+
+            <label class="form-label" for="confirm-email"
+                >Confirm Email Address:
+            </label>
+            <input type="email" id="confirm-email" name="confirm-email" />
+
+            <label class="form-label" for="question">Question:</label>
+            <textarea id="question" name="question" rows="20"></textarea>
+            <br />
+            <button type="button" onclick="checkEmails()">Submit</button>
+        </form>
+
+        <script>
+            function checkEmails() {
+                var email = document.getElementById("email").value;
+                var confirmEmail =
+                    document.getElementById("confirm-email").value;
+                if (email !== confirmEmail) {
+                    alert("Emails do not match!");
+                }
+            }
+        </script>
+    </body>
+</html>
